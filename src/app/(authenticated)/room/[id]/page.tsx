@@ -19,6 +19,7 @@ async function RoomContent({ params }: PageProps) {
 }
 
 export default function RoomPage(props: PageProps) {
+  // TODO: use a loader
   return (
     <Suspense
       fallback={
